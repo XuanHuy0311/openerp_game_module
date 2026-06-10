@@ -21,6 +21,6 @@
         <menuitem action="action_studio" id="menu_studio_list" name="Studio phát triển game" parent="menu_company_parent" sequence="20"/>
         <menuitem action="action_member" id="menu_member_list" name="Nhân viên" parent="menu_company_parent" sequence="30"/>
 
-        <menuitem action="action_role" id="menu_role_list" name="Vai tro" parent="menu_company_parent" sequence="40"/>
+        <menuitem action="action_role" id="menu_role_list" name="Vai trò" parent="menu_company_parent" sequence="40"/>
     </data>
 </openerp>

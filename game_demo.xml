@@ -16,12 +16,12 @@
 
         <!-- Nhân viên -->
         <record id="member_1" model="game.member">
-            <field name="name">Nguyen Van An</field>
+            <field name="name">Nguyễn Văn An</field>
             <field name="roles" eval="[(6, 0, [ref('role_designer')])]"/>
         </record>
 
         <record id="member_2" model="game.member">
-            <field name="name">Tran Thi Binh</field>
+            <field name="name">Trần Thị Bình</field>
             <field name="roles" eval="[(6, 0, [ref('role_programmer'), ref('role_artist')])]"/>
         </record>
 
@@ -107,23 +107,23 @@
 
         <!-- Series -->
         <record id="series_pvz" model="game.series">
-            <field name="name">Plants vs. Zombies</field>
+            <field name="name">Plants vs. Zombies 2025</field>
             <field name="description">Series game thủ thành kết hợp chiến thuật vui nhộn.</field>
         </record>
 
         <record id="series_aov" model="game.series">
-            <field name="name">Arena of Valor</field>
+            <field name="name">Arena of Valor 2026</field>
             <field name="description">Series game MOBA trên di động.</field>
         </record>
 
         <record id="series_pubg" model="game.series">
-            <field name="name">PUBG</field>
-            <field name="description">Series game battle royale sinh ton.</field>
+            <field name="name">PUBG 2026</field>
+            <field name="description">Series game battle royale sinh tồn.</field>
         </record>
 
         <record id="series_clash" model="game.series">
-            <field name="name">Clash of Clans</field>
-            <field name="description">Series game chien thuat xay dung lang va chien dau bang clan.</field>
+            <field name="name">Clash of Clans 2026</field>
+            <field name="description">Series game chiến thuật xây dựng lâu đài và chiến đấu cùng clan.</field>
         </record>
 
         <!-- Game -->
@@ -143,7 +143,7 @@
         </record>
 
         <record id="game_2" model="game.game">
-            <field name="name">Lien Quan Mobile 2027</field>
+            <field name="name">Liên Quân Mobile</field>
             <field name="description">Game MOBA trên di động với nhiều chế độ thi đấu.</field>
             <field name="genres" eval="[(6, 0, [ref('genre_moba')])]"/>
             <field name="release_date">2024-11-29 00:00:00</field>
@@ -158,12 +158,12 @@
         </record>
 
         <record id="game_pubg" model="game.game">
-            <field name="name">PUBG Battlegrounds 2099</field>
-            <field name="description">Game battle royale nhieu nguoi choi voi ban do rong va chien thuat sinh ton.</field>
+            <field name="name">PUBG Battlegrounds</field>
+            <field name="description">Game battle royale nhiều người chơi với bản đồ rộng và chiến thuật sinh tồn.</field>
             <field name="genres" eval="[(6, 0, [ref('genre_battle_royale'), ref('genre_action')])]"/>
             <field name="release_date">2024-03-23 00:00:00</field>
             <field name="status">released</field>
-            <field name="notes">Ho tro PC va thiet bi di dong.</field>
+            <field name="notes">Hỗ trợ PC và thiết bị di động.</field>
             <field name="price">12.99</field>
             <field name="publisher_id" ref="publisher_krafton"/>
             <field name="studio_id" ref="studio_pubg"/>
@@ -173,12 +173,12 @@
         </record>
 
         <record id="game_clash_of_clans" model="game.game">
-            <field name="name">Clash of Clans 2099</field>
-            <field name="description">Game chien thuat xay dung lang, nang cap quan doi va chien dau cung clan.</field>
+            <field name="name">Clash of Clans</field>
+            <field name="description">Game chiến thuật xây dựng lâu đài, nâng cấp quân đội và chiến đấu cùng clan.</field>
             <field name="genres" eval="[(6, 0, [ref('genre_strategy'), ref('genre_casual')])]"/>
             <field name="release_date">2024-08-02 00:00:00</field>
             <field name="status">released</field>
-            <field name="notes">Phu hop cho Android va iOS.</field>
+            <field name="notes">Phù hợp cho Android và iOS.</field>
             <field name="price">4.99</field>
             <field name="publisher_id" ref="publisher_supercell"/>
             <field name="studio_id" ref="studio_supercell"/>
@@ -202,13 +202,13 @@
 
         <record id="version_pubg_1" model="game.version">
             <field name="version_name">2.1.0</field>
-            <field name="enhancement_notes">Them ban do moi, can bang vu khi va toi uu hieu nang.</field>
+            <field name="enhancement_notes">Thêm bản đồ mới, cân bằng vũ khí và tối ưu hiệu năng.</field>
             <field name="game_id" ref="game_pubg"/>
         </record>
 
         <record id="version_clash_1" model="game.version">
             <field name="version_name">1.1.0</field>
-            <field name="enhancement_notes">Them cap nha chinh moi va cai thien matchmaking clan war.</field>
+            <field name="enhancement_notes">Thêm cập nhật nhà chính mới và cải thiện clan war.</field>
             <field name="game_id" ref="game_clash_of_clans"/>
         </record>
     </data>
